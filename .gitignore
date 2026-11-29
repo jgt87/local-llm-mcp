@@ -5,4 +5,6 @@ dist/
 # repowise owner-digest key (local)
 .repowise/events.key
 .repowise/
-.claude/
+.claude/settings.local.json
+.claude/CLAUDE.md
+.claude/worktrees/
